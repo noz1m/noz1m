@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="209" viewBox="0 0 900 209" font-family="Arial,Helvetica,sans-serif">
+<rect x="1" y="1" width="898" height="206" rx="8" fill="#0d1117" stroke="#3d444d"/>
+<text x="22" y="33" font-size="17" font-weight="600" text-anchor="start" fill="#f0f6fc">Languages</text>
+<text x="874" y="33" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">11 public repositories · excluding forks</text>
+<circle cx="28" cy="65" r="6" fill="#7355dd" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="42" y="70" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">C#</text>
+<text x="276" y="70" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">79.1%</text>
+<circle cx="324" cy="65" r="6" fill="#3178c6" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="338" y="70" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">TypeScript</text>
+<text x="572" y="70" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">16.0%</text>
+<circle cx="620" cy="65" r="6" fill="#e34c26" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="634" y="70" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">HTML</text>
+<text x="868" y="70" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">1.6%</text>
+<circle cx="28" cy="99" r="6" fill="#222c37" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="42" y="104" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">ShaderLab</text>
+<text x="276" y="104" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">1.5%</text>
+<circle cx="324" cy="99" r="6" fill="#663399" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="338" y="104" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">CSS</text>
+<text x="572" y="104" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">1.0%</text>
+<circle cx="620" cy="99" r="6" fill="#3572A5" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="634" y="104" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">Python</text>
+<text x="868" y="104" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">0.4%</text>
+<circle cx="28" cy="133" r="6" fill="#f1e05a" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="42" y="138" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">JavaScript</text>
+<text x="276" y="138" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">0.2%</text>
+<circle cx="324" cy="133" r="6" fill="#89e051" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="338" y="138" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">Shell</text>
+<text x="572" y="138" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">0.1%</text>
+<circle cx="620" cy="133" r="6" fill="#384d54" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="634" y="138" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">Dockerfile</text>
+<text x="868" y="138" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">&lt;0.1%</text>
+<circle cx="28" cy="167" r="6" fill="#aace60" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="42" y="172" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">HLSL</text>
+<text x="276" y="172" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">&lt;0.1%</text>
+<circle cx="324" cy="167" r="6" fill="#012456" stroke="#ffffff" stroke-opacity=".16"/>
+<text x="338" y="172" font-size="15" font-weight="600" text-anchor="start" fill="#f0f6fc">PowerShell</text>
+<text x="572" y="172" font-size="14" font-weight="400" text-anchor="end" fill="#a9b4bf">&lt;0.1%</text>
+</svg>
