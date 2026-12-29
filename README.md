@@ -63,13 +63,6 @@ My goal is to become a software engineer who writes clean code and builds reliab
   <img src="./assets/tools/twitch.png" alt="Twitch" title="Twitch" width="45">
 </p>
 
-## GitHub activity
-
-<a href="https://github.com/noz1m#js-contribution-activity-description"><picture>
-    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/calendar-mobile.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/calendar.svg" alt="Open the interactive GitHub contribution calendar">
-  </picture></a>
-
 <picture>
     <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/languages-mobile.svg">
     <img width="100%" src="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/languages.svg" alt="Language shares across my public repositories, excluding forks">
