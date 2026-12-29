@@ -1,4 +1,4 @@
-<img src="./assets/banner.png" width="100%" alt="Two pixelated hands reaching through a retro computer window">
+<img src="./assets/banner.png" width="100%" alt="Nozim — Backend Developer">
 
 ## About me
 
