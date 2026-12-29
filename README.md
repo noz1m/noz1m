@@ -65,9 +65,14 @@ My goal is to become a software engineer who writes clean code and builds reliab
 
 ## GitHub activity
 
+<a href="https://github.com/noz1m#js-contribution-activity-description"><picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/calendar-mobile.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/calendar.svg" alt="Open the interactive GitHub contribution calendar">
+  </picture></a>
+
 <picture>
-    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/activity-mobile.svg">
-    <img width="100%" src="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/activity.svg" alt="Contributions over the past year and language shares across my public repositories, excluding forks">
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/languages-mobile.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/languages.svg" alt="Language shares across my public repositories, excluding forks">
   </picture>
 
 ## Achievements &amp; stats
