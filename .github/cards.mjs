@@ -83,3 +83,31 @@ const metrics = [box(1,1,798,108)]
   metrics.push(icons[i].replace('<svg ',`<svg x="${x-13}" y="12" `),text(x,66,numbers[i],22,600,'middle'),dim(x,90,label,'middle'))
 })
 save('metrics',800,110,metrics)
+
+// Phone-sized cards keep all languages and the complete contribution history.
+const rows = Math.ceil(list.length/2)
+const phone = [box(1,1,358,125),text(14,25,cal.totalContributions+' contributions in the last year',15,600)]
+const dx = 332 / cal.weeks.length
+cal.weeks.forEach(({contributionDays:days},i)=>{
+  for (const day of days) {
+    const row = new Date(day.date).getUTCDay()
+    phone.push(box((14+i*dx).toFixed(2),38+row*7,5,5,1,colors[day.contributionLevel],'none'))
+  }
+})
+phone.push(dim(175,111,'Less'),dim(312,111,'More'))
+Object.values(colors).forEach((c,i)=>phone.push(box(213+i*18,100,13,13,2,c,'#242c35')))
+phone.push(box(1,139,358,73+rows*31),text(14,165,'Languages',16,600),
+  dim(14,187,repos.length+' public repositories · excluding forks'))
+list.forEach(({name,size,color},i)=>{
+  const x = 14+i%2*174, y = 217+Math.floor(i/2)*31, share = size*100/bytes
+  phone.push(`<circle cx="${x+5}" cy="${y-5}" r="5" fill="${color}" stroke="#ffffff" stroke-opacity=".16"/>`,
+    text(x+15,y,name,name.length>13?11:14,600),dim(x+158,y,share<0.1?'<0.1%':share.toFixed(1)+'%','end'))
+})
+save('activity-mobile',360,214+rows*31,phone)
+const small = [box(1,1,358,160)]
+;['Repositories','Stars','Pull requests','Followers'].forEach((label,i)=>{
+  const x=90+i%2*180, y=30+Math.floor(i/2)*77
+  small.push(icons[i].replace('<svg ',`<svg x="${x-30}" y="${y-13}" `),
+    text(x+5,y+7,numbers[i],20,600),dim(x,y+31,label,'middle'))
+})
+save('metrics-mobile',360,162,small)

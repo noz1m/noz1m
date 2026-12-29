@@ -65,13 +65,19 @@ My goal is to become a software engineer who writes clean code and builds reliab
 
 ## GitHub activity
 
-<img width="100%" src="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/activity.svg" alt="Contributions over the past year and language shares across my public repositories, excluding forks">
+<picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/activity-mobile.svg">
+    <img width="100%" src="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/activity.svg" alt="Contributions over the past year and language shares across my public repositories, excluding forks">
+  </picture>
 
 ## Achievements &amp; stats
 
 <p align="center">
   <a href="https://github.com/noz1m?achievement=pull-shark&amp;tab=achievements"><img src="./assets/pull-shark.png" width="9%" alt="Pull Shark" title="Pull Shark"></a>
-  <img width="88%" src="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/metrics.svg" alt="Public repositories, stars, pull requests and followers">
+  <picture>
+    <source media="(max-width: 760px)" srcset="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/metrics-mobile.svg">
+    <img width="88%" src="https://raw.githubusercontent.com/noz1m/noz1m/profile-cards/metrics.svg" alt="Public repositories, stars, pull requests and followers">
+  </picture>
 </p>
 
 ## Selected projects
